@@ -9,7 +9,7 @@ const Home = () => {
   return (
     <div className="flex flex-col items-center gap-10 content-center ">
       <Intro
-        imgurl="/image3.png"
+        imgurl="/img1.jpeg"
         alt="Chyavan_image"
         imght="70"
         imgwth="100"

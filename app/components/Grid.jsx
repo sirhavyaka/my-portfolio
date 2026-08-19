@@ -107,6 +107,42 @@ const SkillsGrid = () => {
         </svg>
       ),
     },
+      {
+      name: "MCP",
+      icon: (
+        <Image
+          src={"/images.png"}
+          height={40}
+          width={45}
+          alt="MCP"
+          className="rounded-full"
+        />
+      ),
+    },
+      {
+      name: "FastAPI",
+      icon: (
+        <Image
+          src={"/fastapi.png"}
+          height={40}
+          width={45}
+          alt="FastAPI"
+          className="rounded-full"
+        />
+      ),
+    },
+      {
+      name: "PostgreSQL",
+      icon: (
+        <Image
+          src={"/post.png"}
+          height={40}
+          width={49}
+          alt="PostgreSQL"
+          className="rounded-full h-11"
+        />
+      ),
+    },
   ];
 
   return (
